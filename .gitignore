@@ -1,0 +1,10 @@
+# Runtime-generated data — never commit
+accounts/
+active
+
+# macOS
+.DS_Store
+
+# Backup files
+*.bak
+*.backup

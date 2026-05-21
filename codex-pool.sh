@@ -21,7 +21,7 @@
 
 set -euo pipefail
 
-POOL_DIR="${CODEX_POOL_DIR:-$(cd "$(dirname "$0")" && pwd)}"
+POOL_DIR="${CODEX_POOL_DIR:-$HOME/.codex-pool}"
 ACCOUNTS_DIR="$POOL_DIR/accounts"
 ACTIVE_FILE="$POOL_DIR/active"
 CODEX_HOME="$HOME/.codex"

@@ -163,11 +163,16 @@ cd ~/codex-pool
   ├── plugins/                     ← shared across all accounts
   └── history.jsonl                ← shared across all accounts
 
-~/codex-pool/                      ← codex-pool project
+~/.codex-pool/                     ← codex-pool runtime data
   ├── accounts/                    ← per-account auth.json copies
   │   ├── evan-plus-1/auth.json
   │   └── evan-plus-2/auth.json
-  └── active                       ← name of currently active account
+  └── active                       ← active account name
+
+~/codex-pool/                      ← project code (git clone directory)
+  ├── codex-pool.sh
+  ├── install.sh
+  └── docs/
 ```
 
 ---

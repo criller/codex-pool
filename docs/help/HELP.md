@@ -158,18 +158,23 @@ cd ~/codex-pool
 ## 文件布局
 
 ```
-~/.codex/                          ← Codex CLI 的主目录（始终不变）
+~/.codex/                          ← Codex CLI 主目录（始终不变）
   ├── auth.json                    ← 唯一被替换的文件
   ├── sessions/                    ← 所有账号共享
   ├── config.toml                  ← 所有账号共享
   ├── plugins/                     ← 所有账号共享
   └── history.jsonl                ← 所有账号共享
 
-~/codex-pool/    ← codex-pool 项目
-  ├── accounts/                    ← 各账号的 auth.json 副本
+~/.codex-pool/                     ← codex-pool 运行时数据
+  ├── accounts/                    ← 各账号 auth.json 副本
   │   ├── evan-plus-1/auth.json
   │   └── evan-plus-2/auth.json
   └── active                       ← 当前活跃账号名称
+
+~/codex-pool/                      ← 项目代码（git clone 目录）
+  ├── codex-pool.sh
+  ├── install.sh
+  └── docs/
 ```
 
 ## 常见问题

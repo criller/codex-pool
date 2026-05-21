@@ -109,27 +109,29 @@ This means your chat history, config, and plugins survive every account switch.
 ## Project Structure
 
 ```
-codex-pool/
-├── codex-pool.sh      # Core script
-├── install.sh         # One-command installer
-├── README.md          # Project overview (Chinese)
-├── README_EN.md       # Project overview (English)
+codex-pool/                    # Project code (git clone)
+├── codex-pool.sh              # Core script
+├── install.sh                 # One-command installer
+├── README.md / README_EN.md   # Project overview
 │
 ├── docs/
 │   ├── design/
-│   │   ├── DESIGN.md           # Design doc (Chinese)
-│   │   └── PHASE2_DESIGN.md    # Phase 2 roadmap (Chinese)
+│   │   ├── DESIGN.md
+│   │   └── PHASE2_DESIGN.md
 │   └── help/
-│       ├── HELP.md             # Usage guide (Chinese)
-│       └── HELP_EN.md          # Usage guide (English)
+│       ├── HELP.md
+│       └── HELP_EN.md
 │
-├── accounts/          # Per-account token storage
+└── .gitignore
+
+~/.codex-pool/                 # Runtime data (auto-generated)
+├── accounts/                  # Per-account token storage
 │   ├── evan-plus-1/
 │   │   ├── auth.json
 │   │   └── meta.json
 │   └── evan-plus-2/
 │       └── ...
-└── active             # Currently active account name
+└── active                     # Active account name
 ```
 
 ---

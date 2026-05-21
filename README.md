@@ -134,25 +134,29 @@ Codex CLI 的登录信息存储在 `~/.codex/auth.json`，其中包含长期有�
 ## 项目结构
 
 ```
-codex-pool/
-├── codex-pool.sh      # 核心脚本
-├── install.sh         # 一键安装
-├── README.md          # 项目总览
+codex-pool/                    # 项目代码（git clone）
+├── codex-pool.sh              # 核心脚本
+├── install.sh                 # 一键安装
+├── README.md / README_EN.md   # 项目总览
 │
 ├── docs/
 │   ├── design/
-│   │   ├── DESIGN.md           # 设计方案
-│   │   └── PHASE2_DESIGN.md    # Phase 2 规划
+│   │   ├── DESIGN.md
+│   │   └── PHASE2_DESIGN.md
 │   └── help/
-│       └── HELP.md             # 使用帮助 + 场景示例
+│       ├── HELP.md
+│       └── HELP_EN.md
 │
-├── accounts/          # 账号 token 存储
+└── .gitignore
+
+~/.codex-pool/                 # 运行时数据（自动生成）
+├── accounts/                  # 各账号 token 存储
 │   ├── evan-plus-1/
 │   │   ├── auth.json
 │   │   └── meta.json
 │   └── evan-plus-2/
 │       └── ...
-└── active             # 当前活跃账号
+└── active                     # 当前活跃账号
 ```
 
 ---
